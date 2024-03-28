@@ -6,7 +6,7 @@ In this lab I used Anaconda Cloud to learn how to use Python programming languag
 ## Testing Results: 
 
 I ran and tested the following code. Descriptions of the code and outputs are included in the link.
-[Link to code](https://github.com/hrma240/Lab-10/blob/main/Lab1%20(3).ipynb)
+[Link](https://github.com/hrma240/Lab-10/blob/main/Lab1%20(3).ipynb)
 
 
 ## Conclusions:
